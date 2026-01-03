@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Royal Silk Velvet",
+    "category": "Premium Silk",
+    "price": "Rp 125.000 /meter",
+    "image": "https://m.media-amazon.com/images/I/A1KcKhKusqL._AC_UF1000,1000_QL80_.jpg",
+    "desc": "Kain sutra velvet dengan tekstur lembut, jatuh (flowy), dan kilau mewah yang elegan. Sangat mewah untuk gaun malam dan dress formal."
+  },
+  {
+    "id": 2,
+    "name": "Organic Linen Pure",
+    "category": "Linen",
+    "price": "Rp 85.000 /meter",
+    "image": "https://wildlinens.com/cdn/shop/products/tropikala-00602.jpg?v=1666706803",
+    "desc": "Linen murni 100% serat alami. Sejuk di kulit, menyerap keringat, sangat cocok untuk kemeja casual atau dress musim panas bergaya earthy."
+  },
+  {
+    "id": 3,
+    "name": "Batik Tulis Madura",
+    "category": "Batik",
+    "price": "Rp 450.000 /pcs",
+    "image": "https://assets-a1.kompasiana.com/statics/files/1429367602923140476.jpg",
+    "desc": "Mahakarya pengrajin lokal dengan detail motif flora yang rumit. Menggunakan teknik canting tradisional dengan warna yang sangat awet."
+  },
+  {
+    "id": 4,
+    "name": "Italian Wool Grade A",
+    "category": "Wool",
+    "price": "Rp 210.000 /meter",
+    "image": "https://www.tessutidelarte.com/media/catalog/product/cache/e4d64343b1bc593f1c5348fe05efa4a6/_/d/_dsc6408.jpg",
+    "desc": "Bahan jas premium standard Eropa. Tebal namun tetap breathable, tidak mudah kusut, memberikan siluet tegas untuk tuxedo dan jas kerja."
+  },
+  {
+    "id": 5,
+    "name": "French Chantilly Lace",
+    "category": "Brocade",
+    "price": "Rp 175.000 /meter",
+    "image": "https://fabrics-fabrics.com/cdn/shop/products/6882-lc-1.jpg?v=1571709382",
+    "desc": "Renda Chantilly yang sangat halus dengan motif bunga kecil yang klasik. Sering digunakan sebagai lapisan luar kebaya pengantin."
+  },
+  {
+    "id": 8,
+    "name": "Viscose Rayon Premium",
+    "category": "Rayon",
+    "price": "Rp 35.000 /meter",
+    "image": "https://asset.kompas.com/crops/Bm8Xpg64bmbf2GuKvkEaHKSkgaM=/0x0:0x0/750x500/data/photo/buku/63a17578b461a.jpg",
+    "desc": "Bahan rayon kualitas ekspor yang super adem dan lembut di kulit. Sangat nyaman untuk pakaian rumah, piyama, atau tunik santai."
+  },
+  {
+    "id": 6,
+    "name": "Japanese Cotton Toyobo",
+    "category": "Cotton",
+    "price": "Rp 55.000 /meter",
+    "image": "https://mitramulia.com/kcfinder/upload/files/Busana%20Muslim/Toyobo%203.png",
+    "desc": "Katun Toyobo asli impor Jepang. Serat rapat, tidak menerawang, sedikit glossy, dan sangat mudah disetrika."
+  },
+  {
+    "id": 7,
+    "name": "Premium Tulle Dot",
+    "category": "Brocade",
+    "price": "Rp 65.000 /meter",
+    "image": "https://down-id.img.susercontent.com/file/id-11134207-7qula-ljqqg7x2mpnrd0",
+    "desc": "Kain tile transparan dengan aksen bintik (dot) yang manis. Cocok untuk aksen lengan baju, rok tutu, atau kombinasi dress pesta."
+  },
+  {
+    "id": 9,
+    "name": "Pure Mulberry Silk",
+    "category": "Premium Silk",
+    "price": "Rp 320.000 /meter",
+    "image": "https://image.made-in-china.com/202f0j00EVbYHretRqcQ/Non-Toxic-Snow-Silk-Custom-100-Pure-Mulberry-Silk-Fabric-16-19-22-25mm-Plain-Dyed-Charmeuse-Oeko-Tex100-Fabric.webp",
+    "desc": "Sutra murni dari ulat sutra mulberry. Tekstur sangat halus seperti air, berkilau alami, dan memiliki efek mendinginkan kulit."
+  },
+  {
+    "id": 10,
+    "name": "Cotton Combed 30s",
+    "category": "Cotton",
+    "price": "Rp 40.000 /meter",
+    "image": "https://bikin.co/konveksi-baju/wp-content/uploads/2019/11/Bikin.co-Cotton-Combad-30s.jpg",
+    "desc": "Bahan kaos standar distro. Terbuat dari serat kapas alami yang sudah disisir (combed), sehingga sangat halus dan tidak gatal."
+  },
+  {
+    "id": 11,
+    "name": "Vintage Corduroy",
+    "category": "Wool",
+    "price": "Rp 95.000 /meter",
+    "image": "https://www.lunartextile.com/wp-content/uploads/2019/01/Kain-Corduroy.jpg",
+    "desc": "Kain bertekstur garis-garis menonjol yang memberikan kesan retro. Kuat, hangat, dan sangat populer untuk celana maupun jaket."
+  },
+  {
+    "id": 12,
+    "name": "Jacquard Emboss",
+    "category": "Premium Silk",
+    "price": "Rp 110.000 /meter",
+    "image": "https://bunny-wp-pullzone-skqqsftbkd.b-cdn.net/wp-content/uploads/2013/07/Jacquard-wrinkle-emboss.jpg",
+    "desc": "Kain dengan motif yang ditenun langsung ke dalam kain (bukan cetak). Memberikan efek tekstur 3D yang sangat elegan."
+  }
+]
